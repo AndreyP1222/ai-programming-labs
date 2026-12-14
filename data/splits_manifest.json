@@ -1,0 +1,4508 @@
+{
+  "train": [
+    {
+      "path": "data/raw/cloudy/cloudy195.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy44.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy132.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy18.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy128.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy54.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy272.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy207.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy116.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy31.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy120.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy95.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy192.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy298.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy284.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy97.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy91.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy133.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy241.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy255.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy5.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy10.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy300.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy55.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy229.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy219.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy50.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy285.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy177.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy103.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy84.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy21.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy270.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy13.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy37.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy262.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy56.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy196.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy202.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy142.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy57.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy47.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy78.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy165.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy70.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy19.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy64.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy242.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy287.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy149.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy104.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy71.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy122.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy39.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy200.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy224.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy237.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy194.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy85.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy27.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy38.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy48.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy140.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy6.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy34.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy295.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy41.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy218.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy158.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy286.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy137.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy217.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy72.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy73.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy33.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy107.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy22.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy189.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy77.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy24.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy69.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy235.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy240.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy3.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy232.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy289.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy127.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy89.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy99.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy159.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy259.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy7.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy288.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy176.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy145.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy223.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy181.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy46.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy179.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy244.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy186.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy293.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy290.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy275.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy169.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy230.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy129.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy118.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy162.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy153.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy175.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy210.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy32.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy271.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy238.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy81.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy283.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy193.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy297.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy63.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy209.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy108.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy208.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy164.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy82.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy126.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy105.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy154.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy17.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy26.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy30.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy102.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy96.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy173.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy58.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy53.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy49.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy185.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy252.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy144.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy59.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy168.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy123.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy215.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy14.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy214.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy51.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy1.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy43.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy250.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy87.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy167.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy36.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy178.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy280.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy265.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy125.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy100.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy226.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy157.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy65.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy86.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy249.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy76.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy188.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy28.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy236.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy197.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy60.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy243.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy134.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy124.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy98.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy12.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy212.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy216.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy268.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy29.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy182.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy281.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy263.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy198.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy233.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy269.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy222.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy228.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy62.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy130.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy16.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy131.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy204.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy247.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy83.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy213.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy25.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy279.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy282.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy67.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy23.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy148.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy9.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy8.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy191.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy171.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy106.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy52.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy111.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy278.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy276.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy174.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/rain/rain68.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain158.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain12.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain211.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain105.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain201.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain124.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain6.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain30.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain185.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain91.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain133.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain38.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain183.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain187.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain31.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain136.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain132.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain151.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain173.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain26.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain106.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain203.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain194.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain51.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain165.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain24.jpeg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain212.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain46.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain23.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain2.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain19.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain177.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain147.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain69.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain41.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain8.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain182.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain17.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain143.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain207.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain65.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain87.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain81.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain21.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain160.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain28.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain120.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain97.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain139.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain62.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain34.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain85.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain150.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain202.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain5.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain193.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain145.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain175.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain144.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain118.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain152.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain176.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain54.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain101.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain174.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain119.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain189.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain67.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain63.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain53.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain90.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain110.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain127.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain208.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain14.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain170.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain140.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain79.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain200.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain191.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain9.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain40.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain186.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain166.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain73.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain102.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain213.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain116.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain179.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain107.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain76.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain10.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain163.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain205.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain180.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain162.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain15.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain32.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain7.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain43.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain199.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain113.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain188.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain137.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain1.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain103.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain130.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain195.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain64.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain206.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain109.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain104.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain197.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain128.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain96.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain157.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain99.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain198.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain172.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain178.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain93.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain138.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain181.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain56.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain95.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain131.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain161.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain92.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain123.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain125.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain37.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain13.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain122.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain61.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain44.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain84.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain169.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain20.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain77.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain164.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain184.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain155.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain94.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain18.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain49.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain50.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain215.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain148.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain29.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/shine/shine248.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine62.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine134.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine129.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine190.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine69.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine94.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine130.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine214.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine32.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine223.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine98.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine64.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine207.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine77.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine211.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine3.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine61.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine121.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine237.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine230.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine2.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine141.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine17.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine68.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine194.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine136.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine30.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine5.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine7.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine158.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine140.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine238.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine60.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine243.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine186.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine233.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine112.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine52.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine185.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine102.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine111.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine119.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine182.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine81.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine4.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine21.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine103.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine70.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine19.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine178.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine157.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine235.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine92.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine184.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine151.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine48.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine110.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine117.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine120.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine163.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine16.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine9.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine38.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine6.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine44.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine204.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine33.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine28.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine97.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine177.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine113.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine58.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine39.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine145.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine91.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine213.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine101.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine49.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine149.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine209.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine72.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine34.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine124.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine55.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine73.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine160.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine189.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine247.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine133.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine236.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine56.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine224.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine142.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine54.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine100.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine18.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine166.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine96.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine82.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine122.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine105.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine66.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine152.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine228.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine51.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine146.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine53.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine106.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine50.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine180.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine22.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine179.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine35.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine125.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine116.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine86.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine108.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine161.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine95.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine221.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine137.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine229.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine126.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine131.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine181.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine107.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine20.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine78.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine154.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine210.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine162.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine246.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine159.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine202.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine36.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine135.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine201.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine198.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine76.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine46.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine172.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine220.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine234.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine13.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine249.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine79.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine156.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine227.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine11.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine205.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine218.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine14.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine15.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine197.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine123.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine10.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine63.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine65.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine191.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine212.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine188.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine8.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine231.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine244.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine195.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine203.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine115.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine24.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine42.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine155.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine109.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine104.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine132.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine89.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine150.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine75.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise250.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise292.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise351.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise328.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise309.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise163.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise2.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise123.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise303.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise296.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise237.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise285.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise265.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise204.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise283.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise302.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise55.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise330.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise25.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise260.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise92.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise268.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise216.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise11.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise28.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise129.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise62.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise132.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise81.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise143.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise44.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise181.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise190.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise170.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise217.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise41.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise107.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise134.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise238.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise264.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise225.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise201.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise240.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise142.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise252.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise349.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise255.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise276.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise57.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise85.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise33.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise171.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise10.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise105.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise282.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise336.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise208.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise124.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise232.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise245.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise68.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise280.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise114.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise8.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise341.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise353.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise18.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise140.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise270.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise120.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise215.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise77.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise242.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise99.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise253.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise158.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise46.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise58.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise185.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise315.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise60.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise19.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise213.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise102.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise334.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise331.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise175.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise233.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise284.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise179.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise273.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise220.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise22.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise290.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise176.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise136.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise345.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise146.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise291.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise98.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise320.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise155.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise172.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise149.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise56.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise69.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise9.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise15.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise174.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise159.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise153.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise119.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise186.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise7.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise47.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise71.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise13.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise194.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise348.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise281.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise100.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise167.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise42.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise51.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise196.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise177.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise74.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise151.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise12.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise86.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise300.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise173.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise335.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise108.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise350.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise5.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise212.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise342.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise161.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise192.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise288.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise206.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise127.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise304.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise314.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise90.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise137.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise267.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise263.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise131.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise160.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise31.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise277.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise224.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise91.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise53.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise144.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise271.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise346.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise247.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise294.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise329.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise307.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise165.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise152.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise36.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise39.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise64.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise279.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise6.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise193.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise1.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise94.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise116.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise319.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise66.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise338.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise135.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise117.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise73.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise16.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise83.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise243.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise147.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise121.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise35.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise112.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise278.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise23.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise79.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise198.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise356.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise168.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise40.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise202.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise45.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise219.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise150.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise241.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise236.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise239.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise195.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise275.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise65.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise126.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise156.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise95.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise326.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise89.jpeg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise354.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise29.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise133.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise301.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise257.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise339.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise231.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise115.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise311.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise191.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise113.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise289.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise125.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise37.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise298.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise157.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise32.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise357.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise178.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise20.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise209.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise207.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise164.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise230.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise96.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise80.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise122.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise67.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise272.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise78.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise246.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise322.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise316.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise26.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise166.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise333.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise110.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise109.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise162.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise128.jpg",
+      "label": "sunrise"
+    }
+  ],
+  "val": [
+    {
+      "path": "data/raw/cloudy/cloudy257.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy15.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy74.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy66.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy246.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy161.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy45.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy205.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy4.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy155.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy267.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy221.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy138.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy42.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy239.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy115.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy248.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy75.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy260.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy160.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy253.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy147.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy180.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy184.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy136.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy183.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy291.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy245.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy203.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy94.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy187.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy121.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy299.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy152.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy296.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy117.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy166.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy277.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy151.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy251.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy109.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy114.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy261.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy68.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy231.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/rain/rain45.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain121.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain59.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain47.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain100.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain115.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain52.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain204.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain168.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain129.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain190.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain16.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain154.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain55.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain146.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain159.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain83.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain25.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain35.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain80.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain57.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain196.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain98.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain48.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain108.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain71.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain88.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain156.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain36.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain126.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain192.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain153.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/shine/shine45.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine153.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine12.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine176.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine241.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine245.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine80.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine217.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine164.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine118.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine250.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine138.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine90.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine208.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine216.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine148.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine26.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine47.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine200.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine206.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine173.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine25.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine239.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine232.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine87.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine147.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine165.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine59.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine99.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine225.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine71.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine169.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine23.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine240.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine139.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine43.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine27.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise221.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise52.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise101.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise169.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise14.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise182.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise203.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise235.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise189.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise145.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise229.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise49.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise72.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise199.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise88.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise184.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise340.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise244.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise188.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise97.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise205.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise214.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise352.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise75.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise308.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise261.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise251.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise295.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise258.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise343.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise317.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise269.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise24.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise63.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise286.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise200.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise234.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise141.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise106.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise305.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise325.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise318.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise43.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise48.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise84.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise287.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise21.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise138.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise187.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise337.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise103.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise355.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise226.jpg",
+      "label": "sunrise"
+    }
+  ],
+  "test": [
+    {
+      "path": "data/raw/cloudy/cloudy266.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy234.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy135.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy273.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy156.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy40.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy119.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy220.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy258.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy264.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy143.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy274.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy88.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy93.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy254.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy199.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy170.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy79.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy256.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy90.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy172.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy101.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy227.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy35.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy20.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy292.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy92.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy190.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy110.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy61.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy206.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy2.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy141.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy112.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy113.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy294.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy139.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy80.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy146.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy163.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy201.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy211.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy225.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy11.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/cloudy/cloudy150.jpg",
+      "label": "cloudy"
+    },
+    {
+      "path": "data/raw/rain/rain60.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain72.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain42.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain114.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain141.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain117.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain22.jpeg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain82.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain135.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain27.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain214.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain209.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain4.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain11.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain89.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain171.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain78.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain112.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain3.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain75.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain39.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain111.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain149.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain167.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain142.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain134.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain210.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain70.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain58.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain33.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain86.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain74.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/rain/rain66.jpg",
+      "label": "rain"
+    },
+    {
+      "path": "data/raw/shine/shine187.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine74.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine196.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine143.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine128.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine226.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine167.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine31.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine192.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine174.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine193.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine85.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine170.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine215.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine168.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine93.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine127.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine67.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine251.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine171.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine242.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine175.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine83.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine252.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine114.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine199.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine183.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine144.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine253.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine40.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine41.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine88.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine37.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine29.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine222.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine57.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine84.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine219.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/shine/shine1.jpg",
+      "label": "shine"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise228.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise87.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise218.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise262.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise197.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise323.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise183.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise249.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise327.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise111.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise254.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise274.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise59.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise4.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise312.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise210.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise306.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise227.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise139.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise211.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise248.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise222.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise50.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise30.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise313.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise321.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise347.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise61.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise223.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise34.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise180.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise3.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise17.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise310.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise70.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise266.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise299.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise148.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise324.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise293.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise104.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise256.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise76.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise332.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise130.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise27.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise82.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise297.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise344.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise259.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise118.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise38.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise154.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise54.jpg",
+      "label": "sunrise"
+    },
+    {
+      "path": "data/raw/sunrise/sunrise93.jpg",
+      "label": "sunrise"
+    }
+  ]
+}
