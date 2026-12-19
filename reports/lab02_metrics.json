@@ -1,0 +1,99 @@
+{
+  "best_epoch": 14,
+  "best_val_acc": 0.9401197604790419,
+  "test_accuracy": 0.9186046511627907,
+  "macro_precision": 0.9261064030131827,
+  "macro_recall": 0.9104118104118104,
+  "macro_f1": 0.9145037738995512,
+  "confusion_matrix": [
+    [
+      38,
+      0,
+      5,
+      2
+    ],
+    [
+      1,
+      28,
+      3,
+      1
+    ],
+    [
+      1,
+      0,
+      37,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      55
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n      cloudy       0.95      0.84      0.89        45\n        rain       1.00      0.85      0.92        33\n       shine       0.82      0.95      0.88        39\n     sunrise       0.93      1.00      0.96        55\n\n    accuracy                           0.92       172\n   macro avg       0.93      0.91      0.91       172\nweighted avg       0.92      0.92      0.92       172\n",
+  "correct_count": 158,
+  "wrong_count": 14,
+  "wrong_examples": [
+    {
+      "path": "data\\raw\\cloudy\\cloudy170.jpg",
+      "true": "cloudy",
+      "pred": "sunrise",
+      "confidence": 0.864
+    },
+    {
+      "path": "data\\raw\\cloudy\\cloudy79.jpg",
+      "true": "cloudy",
+      "pred": "sunrise",
+      "confidence": 0.8608
+    },
+    {
+      "path": "data\\raw\\cloudy\\cloudy110.jpg",
+      "true": "cloudy",
+      "pred": "shine",
+      "confidence": 0.8126
+    },
+    {
+      "path": "data\\raw\\cloudy\\cloudy141.jpg",
+      "true": "cloudy",
+      "pred": "shine",
+      "confidence": 0.9109
+    },
+    {
+      "path": "data\\raw\\cloudy\\cloudy112.jpg",
+      "true": "cloudy",
+      "pred": "shine",
+      "confidence": 0.831
+    },
+    {
+      "path": "data\\raw\\cloudy\\cloudy113.jpg",
+      "true": "cloudy",
+      "pred": "shine",
+      "confidence": 0.9296
+    },
+    {
+      "path": "data\\raw\\cloudy\\cloudy225.jpg",
+      "true": "cloudy",
+      "pred": "shine",
+      "confidence": 0.9943
+    },
+    {
+      "path": "data\\raw\\rain\\rain60.jpg",
+      "true": "rain",
+      "pred": "shine",
+      "confidence": 0.7457
+    },
+    {
+      "path": "data\\raw\\rain\\rain72.jpg",
+      "true": "rain",
+      "pred": "cloudy",
+      "confidence": 0.8976
+    },
+    {
+      "path": "data\\raw\\rain\\rain82.jpg",
+      "true": "rain",
+      "pred": "shine",
+      "confidence": 0.7928
+    }
+  ]
+}
