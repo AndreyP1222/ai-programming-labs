@@ -1,0 +1,24 @@
+[
+  {
+    "arch": "weather_cnn",
+    "frames_tested": 172,
+    "model_size_mb": 1.62,
+    "avg_preprocess_ms": 1.079,
+    "avg_inference_ms": 13.447,
+    "avg_postprocess_ms": 0.055,
+    "avg_total_ms": 14.58,
+    "inference_fps": 74.37,
+    "end_to_end_fps": 68.58
+  },
+  {
+    "arch": "mobilenet_v3_small",
+    "frames_tested": 172,
+    "model_size_mb": 5.93,
+    "avg_preprocess_ms": 1.004,
+    "avg_inference_ms": 6.933,
+    "avg_postprocess_ms": 0.054,
+    "avg_total_ms": 7.99,
+    "inference_fps": 144.24,
+    "end_to_end_fps": 125.15
+  }
+]
