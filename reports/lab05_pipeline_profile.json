@@ -1,0 +1,36 @@
+[
+  {
+    "model": "models/onnx_quant/mobilenet_v3_small_int8_dyn.onnx",
+    "frames": 100,
+    "stages": {
+      "preprocess_ms": 1.122,
+      "inference_ms": 19.837,
+      "postprocess_ms": 0.066,
+      "end_to_end_ms": 21.024,
+      "e2e_p95_ms": 26.154,
+      "e2e_fps": 47.56
+    },
+    "bottleneck": "inference",
+    "sample_prediction": {
+      "class_id": 3,
+      "confidence": 0.6923
+    }
+  },
+  {
+    "model": "models/onnx/mobilenet_v3_small.onnx",
+    "frames": 100,
+    "stages": {
+      "preprocess_ms": 1.302,
+      "inference_ms": 1.249,
+      "postprocess_ms": 0.057,
+      "end_to_end_ms": 2.609,
+      "e2e_p95_ms": 3.376,
+      "e2e_fps": 383.25
+    },
+    "bottleneck": "preprocess",
+    "sample_prediction": {
+      "class_id": 0,
+      "confidence": 0.9925
+    }
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "hardware": {
+    "cpu": true,
+    "gpu": false,
+    "npu": false
+  },
+  "calibration_images_found": 32,
+  "models": {
+    "weather_cnn": {
+      "fp32_ort": {
+        "path": "models\\onnx\\weather_cnn.onnx",
+        "size_mb": 1.613,
+        "mean_ms": 4.304,
+        "p50_ms": 3.463,
+        "p95_ms": 6.008,
+        "fps": 232.32,
+        "rss_before_mb": 362.49,
+        "rss_after_mb": 362.5,
+        "tracemalloc_peak_mb": 0.009
+      },
+      "openvino_nncf_int8": {
+        "available": true,
+        "xml_path": "models\\openvino_int8\\weather_cnn_int8.xml",
+        "size_mb": 0.467
+      },
+      "quant_ort_dynamic_int8": {
+        "path": "models\\onnx_quant\\weather_cnn_int8_dyn.onnx",
+        "size_mb": 0.418,
+        "mean_ms": 73.121,
+        "p50_ms": 69.045,
+        "p95_ms": 104.771,
+        "fps": 13.68,
+        "rss_before_mb": 375.87,
+        "rss_after_mb": 375.87,
+        "tracemalloc_peak_mb": 0.005
+      },
+      "agreement_vs_fp32": {
+        "samples": 32,
+        "top1_agreement": 1.0,
+        "mean_abs_diff": 0.022455,
+        "max_abs_diff": 0.054471
+      },
+      "speedup_fps": 0.06,
+      "size_ratio": 0.26
+    },
+    "mobilenet_v3_small": {
+      "fp32_ort": {
+        "path": "models\\onnx\\mobilenet_v3_small.onnx",
+        "size_mb": 5.815,
+        "mean_ms": 1.076,
+        "p50_ms": 1.084,
+        "p95_ms": 1.295,
+        "fps": 929.66,
+        "rss_before_mb": 373.56,
+        "rss_after_mb": 373.55,
+        "tracemalloc_peak_mb": 0.144
+      },
+      "openvino_nncf_int8": {
+        "available": true,
+        "xml_path": "models\\openvino_int8\\mobilenet_v3_small_int8.xml",
+        "size_mb": 2.459
+      },
+      "quant_ort_dynamic_int8": {
+        "path": "models\\onnx_quant\\mobilenet_v3_small_int8_dyn.onnx",
+        "size_mb": 1.616,
+        "mean_ms": 20.077,
+        "p50_ms": 20.243,
+        "p95_ms": 25.513,
+        "fps": 49.81,
+        "rss_before_mb": 375.19,
+        "rss_after_mb": 375.19,
+        "tracemalloc_peak_mb": 0.005
+      },
+      "agreement_vs_fp32": {
+        "samples": 32,
+        "top1_agreement": 0.0625,
+        "mean_abs_diff": 0.936512,
+        "max_abs_diff": 1.73756
+      },
+      "speedup_fps": 0.05,
+      "size_ratio": 0.28
+    }
+  }
+}
