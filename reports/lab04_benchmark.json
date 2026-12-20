@@ -1,0 +1,50 @@
+[
+  {
+    "arch": "weather_cnn",
+    "runtime": "pytorch_cpu",
+    "mean_ms": 14.131,
+    "p50_ms": 15.367,
+    "p95_ms": 16.897,
+    "fps": 70.77
+  },
+  {
+    "arch": "weather_cnn",
+    "runtime": "onnxruntime_cpu",
+    "mean_ms": 3.595,
+    "p50_ms": 3.133,
+    "p95_ms": 5.834,
+    "fps": 278.13
+  },
+  {
+    "arch": "weather_cnn",
+    "runtime": "openvino_cpu",
+    "mean_ms": 3.351,
+    "p50_ms": 3.323,
+    "p95_ms": 3.587,
+    "fps": 298.44
+  },
+  {
+    "arch": "mobilenet_v3_small",
+    "runtime": "pytorch_cpu",
+    "mean_ms": 6.41,
+    "p50_ms": 6.13,
+    "p95_ms": 7.43,
+    "fps": 156.01
+  },
+  {
+    "arch": "mobilenet_v3_small",
+    "runtime": "onnxruntime_cpu",
+    "mean_ms": 1.141,
+    "p50_ms": 1.164,
+    "p95_ms": 1.266,
+    "fps": 876.18
+  },
+  {
+    "arch": "mobilenet_v3_small",
+    "runtime": "openvino_cpu",
+    "mean_ms": 1.085,
+    "p50_ms": 1.045,
+    "p95_ms": 1.276,
+    "fps": 922.04
+  }
+]
